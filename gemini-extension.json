@@ -1,0 +1,10 @@
+{
+  "name": "openalternative",
+  "version": "1.0.0",
+  "description": "Find ranked open-source alternatives to proprietary software with verified licenses, declared Docker Compose footprints, release platforms, and sourced task answers via openalternative.org.",
+  "mcpServers": {
+    "openalternative": {
+      "httpUrl": "https://openalternative.org/mcp"
+    }
+  }
+}
