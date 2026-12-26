@@ -1,0 +1,15 @@
+{
+  "name": "openalternative",
+  "version": "1.0.0",
+  "description": "Find ranked open-source alternatives to proprietary software with verified licenses, declared Docker Compose footprints, release platforms, and sourced task answers via openalternative.org.",
+  "author": {
+    "name": "OpenAlternative",
+    "url": "https://openalternative.org/"
+  },
+  "homepage": "https://openalternative.org/api/#mcp",
+  "repository": "https://github.com/suvadadepolo-blip/openalternative-skills",
+  "license": "MIT",
+  "icon": "./.claude-plugin/icon.png",
+  "privacyPolicyUrl": "https://openalternative.org/privacy/",
+  "keywords": ["open-source", "alternatives", "self-hosted", "docker-compose", "mcp"]
+}
