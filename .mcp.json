@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "openalternative": {
+      "type": "http",
+      "url": "https://openalternative.org/mcp"
+    }
+  }
+}
